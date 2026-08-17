@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_excel_export_survival",
+  "source_file": "How to change into exel.sas",
+  "source_blob_sha": "c3b715c51321674f07add54d9247107f5dbf5332",
+  "source_commit": "3edb7d9bff231f33029718e4441527199e459761",
+  "notes": "PROC MEANS/FREQ summary plus three PROC PHREG Cox models of follow-up time to breast-cancer event on an age-group covariate; original ODS CHTML Excel export dropped in favor of plain listing output, libname/data source replaced with inline sample follow-up data."
+}

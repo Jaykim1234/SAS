@@ -1,0 +1,182 @@
+                                                  The MEANS Procedure
+
+ Variable          N   N Miss        Minimum         Median        Maximum
+ -------------------------------------------------------------------------
+ QC_MNC_AGE       10        0     39.0000000     53.5000000     71.0000000
+ -------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+QC_MNC_AGE_1    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                       3     30.00            3        30.00
+1                       7     70.00           10       100.00
+
+                                          Cumulative    Cumulative
+QC_MNC_AGE_2    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                       5     50.00            5        50.00
+1                       5     50.00           10       100.00
+     The PHREG Procedure     
+      Model Information      
+
+Data Set            WORK.TEMP
+Dependent Variable  FU_DAY   
+Censoring Variable  BCA      
+Censoring Value(s)  0        
+Ties Handling       BRESLOW  
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+        Class Level Information         
+
+                        Design Variables
+Class         Value                     
+------------  --------  ----------------
+QC_MNC_AGE_1  0                        1
+              1                        0
+QC_MNC_AGE_2  0                        1
+              1                        0
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      10         5         5             50.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               20.634           15.226
+AIC                    20.634           17.226
+SBC                    20.634           16.835
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      5.4083         1      0.0200
+Wald                  3.8261         1      0.0505
+Score                 4.8022         1      0.0284
+
+                                    Analysis of Maximum Likelihood Estimates                                    
+
+Parameter         DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+----------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+QC_MNC_AGE         1  -0.14000         0.07157      3.8261      0.0505         0.869         0.756         1.000
+
+     The PHREG Procedure     
+      Model Information      
+
+Data Set            WORK.TEMP
+Dependent Variable  FU_DAY   
+Censoring Variable  BCA      
+Censoring Value(s)  0        
+Ties Handling       BRESLOW  
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+        Class Level Information         
+
+                        Design Variables
+Class         Value                     
+------------  --------  ----------------
+QC_MNC_AGE_1  0                        1
+              1                        0
+QC_MNC_AGE_2  0                        1
+              1                        0
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      10         5         5             50.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               20.634           19.758
+AIC                    20.634           21.758
+SBC                    20.634           21.368
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      0.8754         1      0.3495
+Wald                  0.9514         1      0.3294
+Score                 1.0138         1      0.3140
+
+                                          Analysis of Maximum Likelihood Estimates                                          
+
+Parameter                     DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+------------  --------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+QC_MNC_AGE_1  0                1   0.90269         0.92546      0.9514      0.3294         2.466         0.402        15.128
+
+     The PHREG Procedure     
+      Model Information      
+
+Data Set            WORK.TEMP
+Dependent Variable  FU_DAY   
+Censoring Variable  BCA      
+Censoring Value(s)  0        
+Ties Handling       BRESLOW  
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+        Class Level Information         
+
+                        Design Variables
+Class         Value                     
+------------  --------  ----------------
+QC_MNC_AGE_1  0                        1
+              1                        0
+QC_MNC_AGE_2  0                        1
+              1                        0
+
+Summary of the Number of Event and Censored Values
+
+   Total     Event  Censored  Percent Censored
+--------  --------  --------  ----------------
+      10         5         5             50.00
+
+             Convergence Status              
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+             Model Fit Statistics             
+
+Criterion  Without Covariates  With Covariates
+---------  ------------------  ---------------
+-2 LOG L               20.634           16.987
+AIC                    20.634           18.987
+SBC                    20.634           18.596
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio      3.6473         1      0.0562
+Wald                  2.8015         1      0.0942
+Score                 3.6713         1      0.0554
+
+                                          Analysis of Maximum Likelihood Estimates                                          
+
+Parameter                     DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+------------  --------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+QC_MNC_AGE_2  0                1   1.88670         1.12723      2.8015      0.0942         6.598         0.724        60.101
+

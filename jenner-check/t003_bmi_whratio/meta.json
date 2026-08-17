@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_bmi_whratio",
+  "source_file": "Cancer vs no cancer/cancerSurvivor.sas",
+  "source_blob_sha": "b494236fcf5725d822cbe3880bb28c44c519ce77",
+  "source_commit": "3edb7d9bff231f33029718e4441527199e459761",
+  "notes": "BMI and waist-hip-ratio categorization (cbmi1/cbmi2/cbmi3/cwhratio1) plus PROC FREQ cross-tabs against the cancer/chronic-disease group with chi-square; original libname swapped for inline sample data matching the height/weight/waist/hip columns."
+}

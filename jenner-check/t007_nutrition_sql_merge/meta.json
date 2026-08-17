@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_nutrition_sql_merge",
+  "source_file": "Nutrition/Nutrition analysis.sas",
+  "source_blob_sha": "f544ab39ef5f7cf8e40a66deaf3bc5395f442487",
+  "source_commit": "3edb7d9bff231f33029718e4441527199e459761",
+  "notes": "PROC SQL column selection, rename, and left-join across baseline and two follow-up waves, plus the breast-cancer flag and fat percent-to-kcal conversion; original libname swapped for inline baseline/follow-up sample data with the same column shape. The final join's `select *` was changed to an explicit column list (a.*, plus the follow-up-2 columns) to avoid a duplicate-DIST_ID warning from the shared join key -- same columns end up in the output, just named explicitly instead of via wildcard."
+}

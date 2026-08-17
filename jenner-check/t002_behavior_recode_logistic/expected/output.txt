@@ -1,0 +1,261 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.THESIS     
+Response Variable          csmok           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+            Response Profile            
+    Probability modeled is csmok='0'    
+
+Ordered Value  csmok     Total Frequency
+-------------  --------  ---------------
+            1  0                       7
+            2  1                       3
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+group1    0                        0
+          1                        1
+DS1_SEX1  1                        0
+          2                        1
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          19.613
+-2 Log L     11.613
+SC           20.824
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                   1    2.4105          3.7966           0.4031      0.5255
+group1     1                1   -0.4855        707.1072           0.0000      0.9995
+cage                        1   -0.0214          0.0633           0.1142      0.7354
+DS1_SEX1   2                1   -0.4855        707.1072           0.0000      0.9995
+
+                   Odds Ratio Estimates                    
+
+                                 95% Wald Confidence Limits
+Effect           Point Estimate                            
+---------------  --------------  ------------  ------------
+group1 1 vs 0             0.615        <0.001             .
+DS1_SEX1 2 vs 1           0.615        <0.001             .
+cage                      0.979         0.865         1.108
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      66.7  Somers' D     0.333
+Percent Discordant      33.3  Gamma         0.333
+Percent Tied             0.0  Tau-a         0.156
+Pairs                     21  c             0.667
+
+                                                   The FREQ Procedure
+
+Table of cdrink by group1
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+cdrink |         0 |         1 |      Total
+-------+-----------+-----------+-----------
+0      |         4 |         3 |          7
+       |     40.00 |     30.00 |      70.00
+       |     57.14 |     42.86 |     100.00
+       |     80.00 |     60.00 |      70.00
+-------+-----------+-----------+-----------
+1      |         1 |         2 |          3
+       |     10.00 |     20.00 |      30.00
+       |     33.33 |     66.67 |     100.00
+       |     20.00 |     40.00 |      30.00
+-------+-----------+-----------+-----------
+Total  |         5 |         5 |         10
+
+Statistics for Table of cdrink by group1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                1 0.4762       0.4902
+Likelihood Ratio Chi-Square               1 0.4831       0.4870
+Continuity Adj. Chi-Square                1 0.0000       1.0000
+Mantel-Haenszel Chi-Square                1 0.4286       0.5127
+
+Phi Coefficient                      0.2182
+Contingency Coefficient              0.2132
+Cramer's V                           0.2182
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+Fisher's Exact Test
+----------------------------------
+Cell (1,1) Frequency (F)                            4
+Left-sided Pr <= F                             0.9167
+Right-sided Pr >= F                            0.5000
+
+Table Probability (P)                          0.4167
+Two-sided Pr <= P                              1.0000
+
+                                                   The FREQ Procedure
+
+Table of pdrink by group1
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+pdrink |         0 |         1 |      Total
+-------+-----------+-----------+-----------
+0      |         2 |         2 |          4
+       |     20.00 |     20.00 |      40.00
+       |     50.00 |     50.00 |     100.00
+       |     40.00 |     40.00 |      40.00
+-------+-----------+-----------+-----------
+1      |         2 |         1 |          3
+       |     20.00 |     10.00 |      30.00
+       |     66.67 |     33.33 |     100.00
+       |     40.00 |     20.00 |      30.00
+-------+-----------+-----------+-----------
+2      |         1 |         2 |          3
+       |     10.00 |     20.00 |      30.00
+       |     33.33 |     66.67 |     100.00
+       |     20.00 |     40.00 |      30.00
+-------+-----------+-----------+-----------
+Total  |         5 |         5 |         10
+
+Statistics for Table of pdrink by group1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                2 0.6667       0.7165
+Likelihood Ratio Chi-Square               2 0.6796       0.7119
+Mantel-Haenszel Chi-Square                1 0.1304       0.7180
+
+Phi Coefficient                      0.2582
+Contingency Coefficient              0.2500
+Cramer's V                           0.2582
+
+WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                   The FREQ Procedure
+
+Table of gexer_wk1 by group1
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+gexer_wk1 |         0 |         1 |      Total
+----------+-----------+-----------+-----------
+1         |         5 |         5 |         10
+          |     50.00 |     50.00 |     100.00
+          |     50.00 |     50.00 |     100.00
+          |    100.00 |    100.00 |     100.00
+----------+-----------+-----------+-----------
+Total     |         5 |         5 |         10
+
+Statistics for Table of gexer_wk1 by group1
+
+Statistic                                DF  Value         Prob
+--------------------------------------------------------------
+Chi-Square                                0 0.0000       1.0000
+Likelihood Ratio Chi-Square               0 0.0000       1.0000
+Mantel-Haenszel Chi-Square                1 0.0000       1.0000
+
+Phi Coefficient                      0.0000
+Contingency Coefficient              0.0000
+Cramer's V                           0.0000
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.THESIS     
+Response Variable          gbmi1           
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        10
+Number of Observations Used        10
+
+            Response Profile            
+    Probability modeled is gbmi1='1'    
+
+Ordered Value  gbmi1     Total Frequency
+-------------  --------  ---------------
+            1  1                       6
+            2  2                       4
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+group1    0                        0
+          1                        1
+DS1_SEX1  1                        0
+          2                        1
+
+      Model Convergence Status      
+
+WARNING: The model did not converge.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          18.813
+-2 Log L     10.813
+SC           20.023
+
+                      Analysis of Maximum Likelihood Estimates                      
+
+Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------  --------------  ---------------  ----------
+Intercept                   1    2.5504          3.9096           0.4256      0.5142
+group1     1                1    0.5406               .           0.0000      1.0000
+cage                        1   -0.0514          0.0681           0.5690      0.4507
+DS1_SEX1   2                1    0.5409               .           0.0000      1.0000
+
+                   Odds Ratio Estimates                    
+
+                                 95% Wald Confidence Limits
+Effect           Point Estimate                            
+---------------  --------------  ------------  ------------
+group1 1 vs 0             1.717             .             .
+DS1_SEX1 2 vs 1           1.718             .             .
+cage                      0.950         0.831         1.086
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      83.3  Somers' D     0.667
+Percent Discordant      16.7  Gamma         0.667
+Percent Tied             0.0  Tau-a         0.356
+Pairs                     24  c             0.833
+
