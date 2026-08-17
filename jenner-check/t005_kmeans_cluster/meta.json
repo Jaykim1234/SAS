@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_kmeans_cluster",
+  "source_file": "Cancer_analysis_k_means/kjh_kmean_code.sas",
+  "source_blob_sha": "8f7c88ea5f04dd615ed464f38c2051c5f4744bf5",
+  "source_commit": "3edb7d9bff231f33029718e4441527199e459761",
+  "notes": "PROC STANDARD + PROC FASTCLUS k-means clustering pipeline over the same risk-factor variable list as the source (3 and 5 cluster runs); original libname swapped for inline sample data, MAXITER reduced from 100000 to 100 to keep the sample run fast."
+}

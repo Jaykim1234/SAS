@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cancer_group_recode",
+  "source_file": "Cancer1 vs Multiple cancer/cancer_analysis_concise.sas",
+  "source_blob_sha": "fde77712fbdb9dd559efaa1ed703a28efa0c1c22",
+  "source_commit": "3edb7d9bff231f33029718e4441527199e459761",
+  "notes": "Age/sex/marital/education/income recode into group1 (single vs multiple cancer sites) plus PROC FREQ chi-square, PROC UNIVARIATE, and PROC TTEST; original libname swapped for inline sample data matching the thesis dataset's column shape."
+}

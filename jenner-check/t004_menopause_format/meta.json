@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_menopause_format",
+  "source_file": "Demention_Reduction/Demention_Reduction.sas",
+  "source_blob_sha": "1655260604f3bd9aa4613fc9ab42e8236031c45d",
+  "source_commit": "3edb7d9bff231f33029718e4441527199e459761",
+  "notes": "Age-group, menarche, menopause, BMI, glucose, and blood-pressure binning plus PROC FORMAT value labels and PROC UNIVARIATE/FREQ; original libname swapped for inline sample data matching the cohort's risk-factor columns."
+}

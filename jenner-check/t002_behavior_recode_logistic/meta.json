@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_behavior_recode_logistic",
+  "source_file": "Odds ratio analysis/Odds ratio analysis.sas",
+  "source_blob_sha": "a0b60e4800eb9f8b8a001a22e7d5158e5fcd6e82",
+  "source_commit": "3edb7d9bff231f33029718e4441527199e459761",
+  "notes": "Smoking/drinking/exercise/BMI recode (csmok/cdrink/gexer_wk1/gbmi1) plus the age+sex-adjusted PROC LOGISTIC odds-ratio models (Model 1); original libname swapped for inline sample data with the same behavior/covariate columns."
+}
